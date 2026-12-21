@@ -93,6 +93,7 @@ Some tools take a `request_id`. Give each new thing its own, and use the same on
 
 Read `help {topic: "canvas"}` before the first one.
 
+- Plain style for processes and rules. For ideas, plans and remarks, `help` shows how to use handwriting, big titles and pen marks.
 - Decide what the picture must tell in one sentence. Leave out what doesn't help to tell it.
 - Say what is there and how it connects, and let `canvas` place it. Use exact places only for a real drawing or a small fix.
 - Choose the layout by meaning: a flow for steps, columns for stages or teams, a grid for things of one kind, a mind map for ideas, a timeline for dates.
@@ -114,7 +115,7 @@ A pinned note shows on the page itself, next to the words it is about. To pin ex
 5. `hovernotesPage.check(spot)` says if it will be found again. `strong` is good. For `likely` or `weak`, choose better words: a heading or a label lasts, a number or a date doesn't.
 6. Give the whole spot to `pin`, unchanged. Never write or repair one by hand.
 
-A pin shows only on that one address: pinned on one order's page, it isn't on the next order's. If the person means all of them, say so before you pin.
+A pin shows only on that one address. If the person may mean every such page, such as every order, ask. Then use `pin {show_on: "pages_like_it"}`, and choose a button or words that every such page has, not a name or a number.
 
 Pins can't go inside a web component or another website's frame. Pin to the part of the page around it.
 
