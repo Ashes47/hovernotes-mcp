@@ -111,7 +111,7 @@ Any app that supports remote MCP servers over Streamable HTTP with OAuth should 
 | Remove | Move things to Trash, and restore them |
 | Share | Change who in your team sees something, and make guest links |
 
-**It asks first.** Your agent is told to show its plan and ask before it changes anything, and to ask again before Trash or sharing. These are instructions, not locks. Your AI app also lets you choose which tools need your approval. We suggest that you keep approval on for `trash`, `share` and `guest_link`.
+**It asks first.** Your agent is told to show its plan and ask before it changes anything, and to ask again before Trash or a guest link. These are instructions, not locks. Your AI app also lets you choose which tools need your approval. We suggest that you keep approval on for `trash`, `share` and `guest_link`.
 
 **It can't** pay or change your plan, delete anything for good, change how you sign in, or connect other devices and agents. Only you can.
 
