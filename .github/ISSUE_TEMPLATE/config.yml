@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: HoverNotes
+    url: https://hovernotes.app
+    about: The app and the browser extension.
+  - name: Privacy
+    url: https://hovernotes.app/privacy
+    about: How HoverNotes handles your data.

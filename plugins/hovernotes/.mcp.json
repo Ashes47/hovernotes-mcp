@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hovernotes": {
+      "type": "http",
+      "url": "https://hovernotes.app/mcp"
+    }
+  }
+}

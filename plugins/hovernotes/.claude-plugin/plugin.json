@@ -1,0 +1,15 @@
+{
+  "name": "hovernotes",
+  "displayName": "HoverNotes",
+  "version": "0.1.0",
+  "description": "Let your agent read and write your HoverNotes: notes on any web page, guides, canvases, captures and go links. It has your permissions and never more.",
+  "author": {
+    "name": "HoverNotes team",
+    "url": "https://hovernotes.app"
+  },
+  "homepage": "https://hovernotes.app",
+  "repository": "https://github.com/Ashes47/hovernotes-mcp",
+  "privacyPolicyUrl": "https://hovernotes.app/privacy",
+  "license": "MIT",
+  "keywords": ["notes", "mcp", "guides", "canvas", "documentation", "browser"]
+}

@@ -1,0 +1,38 @@
+name: Something doesn't work
+description: Connecting, a tool or the skill doesn't do what it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out the text of your notes, private addresses, emails and tokens.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you asked for, what you expected, and what you got.
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: AI app
+      options:
+        - Claude Code
+        - claude.ai or Claude Desktop
+        - ChatGPT
+        - Codex
+        - Cursor
+        - VS Code
+        - Another app
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and error code
+      description: If there was an error, the word in square brackets.
+      placeholder: "write_note, [conflict]"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again

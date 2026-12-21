@@ -1,0 +1,61 @@
+{
+  "about": "The tools and options the skill may name. An option's value lists what it accepts, or is null for free text. options: null means the tool's options aren't settled yet, so the skill must not name any.",
+  "tools": {
+    "workspaces": { "risk": "read", "options": {} },
+    "search": { "risk": "read", "options": null },
+    "read": { "risk": "read", "options": null },
+    "help": { "risk": "read", "options": { "topic": ["basics"] } },
+    "write_note": { "risk": "write", "options": null },
+    "comment": {
+      "risk": "write",
+      "options": {
+        "workspace": null, "item": null,
+        "action": ["add", "reply", "edit", "delete", "restore", "resolve", "reopen"],
+        "comment": null, "text": null, "mention": null, "to_guest": null, "request_id": null
+      }
+    },
+    "organise": {
+      "risk": "write",
+      "options": {
+        "workspace": null,
+        "what": ["tag", "go_link", "page"],
+        "action": ["list", "create", "change", "put_on", "take_off"],
+        "name": null, "new_name": null,
+        "colour": ["grey", "red", "orange", "green", "teal", "blue", "purple", "pink"],
+        "url": null, "fallback": null, "items": null, "request_id": null, "cursor": null
+      }
+    },
+    "upkeep": {
+      "risk": "write",
+      "options": {
+        "workspace": null, "item": null,
+        "action": ["show", "keeper", "review", "outdated", "still_correct"],
+        "who": null, "every": [0, 30, 90, 180], "reason": null
+      }
+    },
+    "canvas": { "risk": "write", "options": null },
+    "guide": { "risk": "write", "options": null },
+    "capture": { "risk": "write", "options": null },
+    "pin": { "risk": "write", "options": null },
+    "upload": { "risk": "write", "options": null },
+    "trash": { "risk": "removes", "options": null },
+    "share": {
+      "risk": "shows others",
+      "options": {
+        "workspace": null, "item": null, "give": null,
+        "level": ["view", "comment", "edit"],
+        "take": null, "guests_too": null
+      }
+    },
+    "guest_link": {
+      "risk": "shows others",
+      "options": {
+        "workspace": null,
+        "action": ["list", "preview", "create", "change", "turn_off"],
+        "item": null, "site": null, "link": null, "days": null, "comments": null,
+        "copying": null, "full_address": null, "request_id": null
+      }
+    }
+  },
+  "page": ["spot", "check", "box", "cover", "uncover"]
+}

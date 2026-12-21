@@ -1,0 +1,15 @@
+name: An idea
+description: Something you want your agent to be able to do in HoverNotes
+labels: ["idea"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What do you want to get done?
+      description: Start with the job, then what is missing. Please leave out private text.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?

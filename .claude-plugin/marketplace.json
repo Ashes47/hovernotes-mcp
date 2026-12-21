@@ -1,0 +1,15 @@
+{
+  "name": "hovernotes",
+  "description": "HoverNotes for your AI agent: notes on any web page, guides and canvases",
+  "owner": {
+    "name": "HoverNotes team",
+    "url": "https://hovernotes.app"
+  },
+  "plugins": [
+    {
+      "name": "hovernotes",
+      "source": "./plugins/hovernotes",
+      "description": "Connects your agent to your HoverNotes account, with a skill for working well with notes, guides and canvases"
+    }
+  ]
+}
