@@ -121,7 +121,7 @@ Changes show who made them, such as "by Claude for you". To disconnect: HoverNot
 
 To pin a note to an exact spot, or to take pictures for a guide, your agent must be able to run a script in a browser, for example with Playwright or Claude in Chrome.
 
-claude.ai and ChatGPT can't pin exactly without such a tool. There, the agent writes the note with the page's address and the words it is about, and you pin it with the HoverNotes extension.
+claude.ai and ChatGPT can't pin exactly without such a tool. There, the agent adds the note to the whole page. The HoverNotes extension lists it when you open that page, and you can choose its spot.
 
 ## Your data
 

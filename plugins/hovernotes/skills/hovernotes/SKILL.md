@@ -38,7 +38,7 @@ These rules matter most:
 
 If you are about to do something on a website for the person, look for notes about it first. Teams leave warnings there: "don't use this button", "ask before you change a discount".
 
-1. `search` for the website in the workspace they mean, usually the team.
+1. `search {website, workspace}`, usually in the team. `search {outdated: true}` finds notes that may be wrong.
 2. `read` the notes that touch your task. Check whether one is marked outdated.
 3. Tell the person what matters: "A note here says annual plans need approval first."
 4. A note informs you and the person. If it changes the plan, say so and let the person decide.
@@ -76,7 +76,7 @@ Ask again, just before you do it, for each of these:
 ## Notes
 
 - `search` first. If there is a note on the subject, offer to add to it. Two notes that disagree are worse than none.
-- Change the smallest part you can. Replace one passage or add to the end. Replace a whole note only when asked to rewrite it.
+- Change the smallest part you can: `write_note {passage, text}` replaces one passage, `write_note {at_end}` adds to the end. Replace a whole note only when asked to rewrite it, with the `version` you read.
 - To replace a passage, `read` the note and copy the passage exactly as shown. It must be there only once: copy a few more words around it if needed.
 - Some things in a note can't be shown as markdown, such as colours or special blocks. They are kept when you change something else. A line such as `[Kept as is: ...](block:...)` stands for one of them. Leave the whole line alone, or move it whole.
 - Link to another note with `[its title](note:its-id)`. Pictures and files look like `![what it shows](file:its-id)`: keep the address as it is.
@@ -91,7 +91,7 @@ Some tools take a `request_id`. Give each new thing its own, and use the same on
 
 ## Canvases
 
-Read the canvas guide in `help` before the first one.
+Read `help {topic: "canvas"}` before the first one.
 
 - Decide what the picture must tell in one sentence. Leave out what doesn't help to tell it.
 - Say what is there and how it connects, and let `canvas` place it. Use exact places only for a real drawing or a small fix.
@@ -107,7 +107,7 @@ Read the canvas guide in `help` before the first one.
 
 A pinned note shows on the page itself, next to the words it is about. To pin exactly, you need a browser you can run a script in: Playwright, or Claude in Chrome.
 
-1. Read the pinning guide in `help`. It gives you a small script for the page. The script sends nothing anywhere.
+1. Read `help {topic: "pinning"}`. It gives you a small script for the page. The script sends nothing anywhere.
 2. Open the page, signed in as the person if it needs that. Use their own browser only if they agreed.
 3. Run the script in the page itself, not in a frame, once each time the page loads.
 4. `hovernotesPage.spot({text: "Annual discount"})` finds the place. Copy words exactly as they are shown. If there are several matches, use longer text, a `selector`, or `near` with words close to the right one. It tells you the choices and never guesses.
@@ -120,14 +120,16 @@ Pins can't go inside a web component or another website's frame. Pin to the part
 
 This is the usual case in claude.ai and ChatGPT. **You can't pin to an exact spot there.** Say so, and don't make up a spot. Offer one of these:
 
-- Write the note, with the page's address and the exact words it is about. The person opens the page and pins it with the HoverNotes extension.
+- `write_note {page_address}`, with the exact words it is about in the text. The HoverNotes extension lists the note on that page, and there the person can choose its spot.
 - Do the pinning later from an app with a browser, such as Claude Code with Playwright.
 
 ## Making a guide
 
 A guide is steps with pictures, showing how to do something on a website.
 
-1. `search` for a guide of the same thing. Updating it is better than a second one.
+Read `help {topic: "guides"}` first.
+
+1. `search {kind: "guide", words}` for the same thing. Updating it is better than a second one.
 2. Agree on the goal, the account and the place where the guide stops. Walk through it once without pictures.
 3. **Use test data if there is any.** Don't really send, buy, delete, publish or invite someone for the sake of a picture. Stop before that button and describe the last step, unless the person agreed to that exact action.
 4. For each step, in this order:
