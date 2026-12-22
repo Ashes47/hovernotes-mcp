@@ -109,7 +109,7 @@ Read `help {topic: "views"}` first.
 - **Properties** are a collection's own fields, such as Status or Owner, with `organise {what: "property"}`. Use the ones that exist before you make new ones. Ask before you delete one.
 - **Templates:** for a new collection, look at `organise {what: "template", action: "list"}` first. A template with the right fields beats building them by hand.
 - **Favorites and Home** belong to the person. Change them only when asked.
-- Before making a tag `public`, ask: it then shows on published pages.
+- Making a tag public is `share` with the tag and `publish`. Ask first: it then shows on published pages. Merging tags is `trash` with `into`.
 
 ## Publishing to the web
 
