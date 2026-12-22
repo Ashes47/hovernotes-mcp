@@ -30,7 +30,7 @@ These rules matter most:
 | Where you are | `workspaces` |
 | Finding and reading | `search`, `read`, `help` |
 | Writing | `write_note`, `comment`, `canvas`, `guide`, `capture`, `pin`, `upload` |
-| Keeping order | `organise` (collections, tags, go links, page names), `upkeep` (who keeps a team note, reviews, outdated) |
+| Keeping order | `organise` (collections, properties, templates, favorites, Home, tags, go links, page names), `upkeep` (who keeps a team note, reviews, outdated) |
 | Removing | `trash` |
 | Letting others see | `share` (in the team, or published to the web), `guest_link` (outside it) |
 
@@ -97,6 +97,17 @@ Read `help {topic: "collections"}` before you file things.
 - Use the collections that exist before you make new ones. Don't reorganise someone's tree unless asked.
 - In a team, a collection's sharing reaches everything inside it, also what is added later. Before moving an item in or out, call `organise {preview: true}` and tell the person who will see it or lose it.
 - `trash` on a collection takes everything inside to Trash too. Say how much: `search {collection}` finds it at any depth.
+- **A collection is also a document.** `read` shows its text as markdown, with a line for each thing in it, canvas previews and views. Change the text with `write_note` and the collection's id, like a note. Moving things in or out is still `organise`.
+
+## Views, properties and templates
+
+Read `help {topic: "views"}` first.
+
+- **Views** are lists, galleries, tables or boards inside a collection's text, or a note's. Put the smallest view that answers the need: a table of open bugs, not every item.
+- **Properties** are a collection's own fields, such as Status or Owner, with `organise {what: "property"}`. Use the ones that exist before you make new ones. Ask before you delete one.
+- **Templates:** for a new collection, look at `organise {what: "template", action: "list"}` first. A template with the right fields beats building them by hand.
+- **Favorites and Home** belong to the person. Change them only when asked.
+- Before making a tag `public`, ask: it then shows on published pages.
 
 ## Publishing to the web
 
