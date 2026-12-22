@@ -31,6 +31,7 @@ These rules matter most:
 | Finding and reading | `search`, `read`, `help` |
 | Writing | `write_note`, `comment`, `canvas`, `guide`, `capture`, `pin`, `upload` |
 | Keeping order | `organise` (collections, properties, templates, favorites, Home, tags, go links, page names), `upkeep` (who keeps a team note, reviews, outdated) |
+| Your notifications and invites | `inbox` |
 | Removing | `trash` |
 | Letting others see | `share` (in the team, or published to the web), `guest_link` (outside it) |
 
@@ -74,6 +75,7 @@ These need more care:
 - **`guest_link`**: always ask, with the preview. Say that anyone with the link can open it, until when, and that turning it off can't undo what was seen.
 - **`comment` with `to_guest`**: a person outside the team reads that reply.
 - **A mention or an outdated report**: these send someone a message.
+- **`inbox` accept**: accepting an invite joins a team. Always ask first.
 
 ## Notes
 
