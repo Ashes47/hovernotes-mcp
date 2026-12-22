@@ -1,7 +1,7 @@
 {
   "name": "hovernotes",
   "displayName": "HoverNotes",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Let your agent read and write your HoverNotes: notes on any web page, guides, canvases, captures and go links. It has your permissions and never more.",
   "author": {
     "name": "HoverNotes team",

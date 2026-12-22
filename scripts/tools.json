@@ -2,12 +2,12 @@
   "about": "The tools and options the skill may name. An option's value lists what it accepts, or is null for free text.",
   "tools": {
     "workspaces": { "risk": "read", "options": {} },
-    "search": { "risk": "read", "options": {"words": null, "workspace": null, "page_address": null, "website": null, "tag": null, "kind": ["any", "note", "guide", "canvas", "capture", "golink", "recording"], "outdated": null, "in_trash": null, "cursor": null} },
+    "search": { "risk": "read", "options": {"words": null, "workspace": null, "page_address": null, "website": null, "tag": null, "collection": null, "kind": ["any", "note", "guide", "canvas", "capture", "golink", "recording"], "outdated": null, "in_trash": null, "cursor": null} },
     "read": { "risk": "read", "options": {"workspace": null, "items": null, "pictures": null, "comments": null, "history": null, "cursor": null} },
-    "help": { "risk": "read", "options": {"topic": ["basics", "canvas", "guides", "pinning"]} },
+    "help": { "risk": "read", "options": {"topic": ["basics", "canvas", "collections", "guides", "pinning", "publishing"]} },
     "write_note": { "risk": "write", "options": {"workspace": null, "item": null, "title": null, "text": null, "at_end": null, "passage": null, "version": null, "tags": null, "new_tags": null, "page_address": null, "show_on": ["as_is", "this_page", "pages_like_it"], "request_id": null} },
     "comment": { "risk": "write", "options": {"workspace": null, "item": null, "action": ["add", "reply", "edit", "delete", "restore", "resolve", "reopen"], "comment": null, "text": null, "mention": null, "to_guest": null, "request_id": null} },
-    "organise": { "risk": "write", "options": {"workspace": null, "what": ["tag", "go_link", "page"], "action": ["list", "create", "change", "put_on", "take_off"], "name": null, "new_name": null, "colour": ["grey", "red", "orange", "green", "teal", "blue", "purple", "pink"], "url": null, "fallback": null, "items": null, "request_id": null, "cursor": null} },
+    "organise": { "risk": "write", "options": {"workspace": null, "what": ["tag", "collection", "go_link", "page"], "action": ["list", "create", "change", "put_on", "take_off", "shortcut", "duplicate"], "name": null, "new_name": null, "colour": ["grey", "red", "orange", "green", "teal", "blue", "purple", "pink"], "emoji": null, "intro": null, "into": null, "url": null, "fallback": null, "items": null, "preview": null, "request_id": null, "cursor": null} },
     "upkeep": { "risk": "write", "options": {"workspace": null, "item": null, "action": ["show", "keeper", "review", "outdated", "still_correct"], "who": null, "every": [0, 30, 90, 180], "reason": null} },
     "canvas": { "risk": "write", "options": {"workspace": null, "canvas": null, "name": null, "website": null, "tag": null, "nodes": null, "arrows": null, "groups": null, "layout": ["flow", "columns", "grid", "mindmap", "timeline"], "direction": ["down", "right"], "beside": null, "change": null, "move": null, "remove": null, "tidy": null, "shapes": null, "around": null, "picture": null, "guests_too": null, "request_id": null} },
     "guide": { "risk": "write", "options": {"workspace": null, "item": null, "title": null, "intro": null, "website": null, "steps": null, "published": null, "version": null, "request_id": null} },
@@ -15,7 +15,7 @@
     "pin": { "risk": "write", "options": {"workspace": null, "item": null, "text": null, "spot": null, "page_address": null, "show_on": ["as_is", "this_page", "pages_like_it"], "request_id": null} },
     "upload": { "risk": "write", "options": {"workspace": null, "data": null} },
     "trash": { "risk": "removes", "options": {"workspace": null, "items": null, "restore": null} },
-    "share": { "risk": "shows others", "options": {"workspace": null, "item": null, "give": null, "level": ["view", "comment", "edit"], "take": null, "guests_too": null} },
+    "share": { "risk": "shows others", "options": {"workspace": null, "item": null, "give": null, "level": ["view", "comment", "edit"], "take": null, "guests_too": null, "publish": ["preview", "on", "off"], "search": null} },
     "guest_link": { "risk": "shows others", "options": {"workspace": null, "action": ["list", "preview", "create", "change", "turn_off"], "item": null, "site": null, "link": null, "days": null, "comments": null, "copying": null, "full_address": null, "request_id": null} }
   },
   "page": ["spot", "check", "box", "cover", "uncover"]

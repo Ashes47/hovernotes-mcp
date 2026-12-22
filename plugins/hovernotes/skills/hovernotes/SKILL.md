@@ -1,6 +1,6 @@
 ---
 name: hovernotes
-description: How to work well in HoverNotes, where people keep notes on any web page, captures, step by step guides, canvases and go links. Use when the user mentions HoverNotes, asks to find, write, pin or tidy notes, wants a guide of how to do something on a website, wants a canvas or diagram in HoverNotes, or asks you to work on a website where their team may have left notes. Not for notes in other apps.
+description: How to work well in HoverNotes, where people keep notes on any web page, captures, step by step guides, canvases, collections and go links. Use when the user mentions HoverNotes, asks to find, write, pin, file or tidy notes, wants to publish notes or a collection to the web, wants a guide of how to do something on a website, wants a canvas or diagram in HoverNotes, or asks you to work on a website where their team may have left notes. Not for notes in other apps.
 ---
 
 # Working in HoverNotes
@@ -30,9 +30,9 @@ These rules matter most:
 | Where you are | `workspaces` |
 | Finding and reading | `search`, `read`, `help` |
 | Writing | `write_note`, `comment`, `canvas`, `guide`, `capture`, `pin`, `upload` |
-| Keeping order | `organise` (tags, go links, page names), `upkeep` (who keeps a team note, reviews, outdated) |
+| Keeping order | `organise` (collections, tags, go links, page names), `upkeep` (who keeps a team note, reviews, outdated) |
 | Removing | `trash` |
-| Letting others see | `share` (in the team), `guest_link` (outside it) |
+| Letting others see | `share` (in the team, or published to the web), `guest_link` (outside it) |
 
 ## Before you work on a website
 
@@ -69,6 +69,8 @@ These need more care:
 
 - **`trash`**: always ask just before. Name the items, and say they can be restored from Trash. It also deletes tags and go links.
 - **`share` with `give`**: say who will see it and what they can do (`view`, `comment` or `edit`).
+- **Moving into or out of a collection**: this can change who sees an item. Use `organise {preview: true}` and say what it says.
+- **`share` with `publish`**: always ask, with the preview. Anyone on the web can read it.
 - **`guest_link`**: always ask, with the preview. Say that anyone with the link can open it, until when, and that turning it off can't undo what was seen.
 - **`comment` with `to_guest`**: a person outside the team reads that reply.
 - **A mention or an outdated report**: these send someone a message.
@@ -84,6 +86,28 @@ These need more care:
 - A good note has a title that says the point, starts with what to do, and is short. Say where a fact came from and when, if it can go out of date.
 - Write in the language the notes there use. Use the tags that exist: `organise {what: "tag", action: "list"}` before you make a new one.
 - If someone changed the note meanwhile, read it again and make your change on the new text. Never write your old copy over theirs.
+
+## Collections
+
+Read `help {topic: "collections"}` before you file things.
+
+- Collections are a tree, nested as deep as needed. `organise {what: "collection", action: "list"}` shows it with ids. Name one by id, name or path, such as "Clients › Acme".
+- Each item lives in one collection at most, its home. To show it in a second place, add a `shortcut` (it opens only for people who may) or a `duplicate` (a separate copy from then on). Never make copies just to file.
+- `create` with `into` to nest it. Add an `emoji` or `intro` only if the person wants them.
+- Use the collections that exist before you make new ones. Don't reorganise someone's tree unless asked.
+- In a team, a collection's sharing reaches everything inside it, also what is added later. Before moving an item in or out, call `organise {preview: true}` and tell the person who will see it or lose it.
+- `trash` on a collection takes everything inside to Trash too. Say how much: `search {collection}` finds it at any depth.
+
+## Publishing to the web
+
+Read `help {topic: "publishing"}` first. `share {publish}` puts one item, or a whole collection as a small website, at an address anyone can open.
+
+1. `share {publish: "preview"}`. Show the person the title, the address, and for a collection how many pages there are and what stays out. Ask. One yes covers that one item or collection.
+2. `share {publish: "on"}`. Add `search: true` only if the person asked for search engines to list it.
+3. It stays live and follows edits. Things moved into a published collection become public too: say so before moving them.
+4. `share {publish: "off"}` stops it at once.
+
+Read the item first as a stranger would, the same as for a guest link. If publishing is turned off for the team, or a page was taken down, tell the person. Don't share it another way.
 
 ## Creating things safely
 
@@ -182,7 +206,7 @@ If something says a limit is reached, say which one and what they can do. Don't 
 1. `read` every item you made or changed. Is the text whole, and are other people's parts still there?
 2. Canvas: look at the last picture. Guide: look at each picture for private things.
 3. Pin: was the last check `strong`? If not, say so.
-4. Is it in the right workspace? Who can see it: only them, the team, guests until a date? Use what the result said, not what you expected.
+4. Is it in the right workspace and collection? Who can see it: only them, the team, guests until a date, anyone on the web? Use what the result said, not what you expected.
 5. No doubles left from a retry, no test items.
 6. Then report in a few lines: what you made or changed, who can see it, the links, and what you couldn't do or check.
 

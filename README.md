@@ -18,6 +18,7 @@ Try asking:
 - *"Make a guide of how to refund an order, with pictures."*
 - *"Draw our signup flow on a canvas, and put the notes about it next to each step."*
 - *"Find notes about the old checkout and tell me which ones look outdated."*
+- *"Put all our onboarding notes in one collection and publish it as a help center."*
 
 ## Install
 
@@ -108,10 +109,11 @@ Any app that supports remote MCP servers over Streamable HTTP with OAuth should 
 |---|---|
 | Read | Search and read notes, guides, canvases, captures and comments |
 | Write | Notes, comments, tags, go links, guides, canvases, captures, and pins on web pages |
+| Organise | Collections inside collections, with shortcuts and duplicates |
 | Remove | Move things to Trash, and restore them |
-| Share | Change who in your team sees something, and make guest links |
+| Share | Change who in your team sees something, make guest links, and publish notes or a whole collection to the web |
 
-**It asks first.** Your agent is told to show its plan and ask before it changes anything, and to ask again before Trash or a guest link. These are instructions, not locks. Your AI app also lets you choose which tools need your approval. We suggest that you keep approval on for `trash`, `share` and `guest_link`.
+**It asks first.** Your agent is told to show its plan and ask before it changes anything, and to ask again before Trash, a guest link or publishing. These are instructions, not locks. Your AI app also lets you choose which tools need your approval. We suggest that you keep approval on for `trash`, `share` and `guest_link`.
 
 **It can't** pay or change your plan, delete anything for good, change how you sign in, or connect other devices and agents. Only you can.
 
