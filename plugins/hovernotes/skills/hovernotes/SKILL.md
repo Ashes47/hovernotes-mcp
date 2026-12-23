@@ -68,7 +68,8 @@ Before the first change, say in a few lines what you will do:
 
 These need more care:
 
-- **`trash`**: always ask just before. Name the items, and say they can be restored from Trash. It also deletes tags and go links.
+- **`trash`**: always ask just before. Name the items, and say they can be restored from Trash. It also deletes tags and go links. It takes up to 50 ids at once: say how many before you start.
+- **Deleting for good**: `trash` with `forever` (items already in Trash) or `empty` (all of Trash you may). It can't be undone. The tool first says how many; tell the person, and call again with `agreed` true only after they say yes.
 - **`share` with `give`**: say who will see it and what they can do (`view`, `comment` or `edit`).
 - **Moving into or out of a collection**: this can change who sees an item. Use `organise {preview: true}` and say what it says.
 - **`share` with `publish`**: always ask, with the preview. Anyone on the web can read it.
@@ -191,7 +192,7 @@ Read `help {topic: "guides"}` first.
 
 One picture without steps is a `capture`.
 
-If a picture with something private was sent, tell the person at once. Offer to move it to Trash, and say that only they can delete it for good.
+If a picture with something private was sent, tell the person at once. Offer to move it to Trash, and then, if they want, to delete it for good after they say yes.
 
 ## Sharing
 
@@ -206,7 +207,7 @@ If a picture with something private was sent, tell the person at once. Offer to 
 There is no tool for these, and trying another way is wrong. Tell them it is on hovernotes.app:
 
 - Pay, or change or cancel a plan.
-- Delete something for good (`trash` can be undone), an account or a team.
+- Delete an account or a team. (Items in Trash can be deleted for good, but only after the person says yes.)
 - Change how they sign in, or connect or disconnect devices and agents.
 
 If something says a limit is reached, say which one and what they can do. Don't delete things to make room unless they ask.

@@ -15,7 +15,7 @@
     "capture": { "risk": "write", "options": {"workspace": null, "picture": null, "title": null, "text": null, "page_address": null, "tags": null, "request_id": null} },
     "pin": { "risk": "write", "options": {"workspace": null, "item": null, "text": null, "spot": null, "page_address": null, "show_on": ["as_is", "this_page", "pages_like_it"], "request_id": null} },
     "upload": { "risk": "write", "options": {"workspace": null, "data": null} },
-    "trash": { "risk": "removes", "options": {"workspace": null, "items": null, "restore": null, "into": null} },
+    "trash": { "risk": "removes", "options": {"workspace": null, "items": null, "restore": null, "into": null, "forever": null, "empty": null, "agreed": null} },
     "share": { "risk": "shows others", "options": {"workspace": null, "item": null, "give": null, "level": ["view", "comment", "edit"], "take": null, "guests_too": null, "publish": ["preview", "on", "off"], "search": null, "copying": null} },
     "guest_link": { "risk": "shows others", "options": {"workspace": null, "action": ["list", "preview", "create", "change", "turn_off"], "item": null, "site": null, "link": null, "days": null, "comments": null, "copying": null, "full_address": null, "picture": null, "request_id": null} }
   },
