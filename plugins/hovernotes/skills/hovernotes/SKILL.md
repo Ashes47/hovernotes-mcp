@@ -83,6 +83,7 @@ These need more care:
 - Change the smallest part you can: `write_note {passage, text}` replaces one passage, `write_note {at_end}` adds to the end. Replace a whole note only when asked to rewrite it, with the `version` you read.
 - To replace a passage, `read` the note and copy the passage exactly as shown. It must be there only once: copy a few more words around it if needed.
 - Some things in a note can't be shown as markdown, such as colours or special blocks. They are kept when you change something else. A line such as `[Kept as is: ...](block:...)` stands for one of them. Leave the whole line alone, or move it whole.
+- To show a recording or a guide inside a note, put `[recording “Demo”](recording:its-id)` or `[guide “Setup”](guide:its-id)` on a line of its own. The recording plays there, the guide shows as a card that opens it. Only people who can open it see it. See `help {topic: "recordings"}`.
 - Link to another note with `[its title](note:its-id)`. Pictures and files look like `![what it shows](file:its-id)`: keep the address as it is.
 - Write links as `[words](address)`. HTML doesn't work: it shows as plain text.
 - A good note has a title that says the point, starts with what to do, and is short. Say where a fact came from and when, if it can go out of date.
@@ -116,9 +117,11 @@ Read `help {topic: "views"}` first.
 Read `help {topic: "publishing"}` first. `share {publish}` puts one item, or a whole collection as a small website, at an address anyone can open.
 
 1. `share {publish: "preview"}`. Show the person the title, the address, and for a collection how many pages there are and what stays out. Ask. One yes covers that one item or collection.
-2. `share {publish: "on"}`. Add `search: true` only if the person asked for search engines to list it.
+2. `share {publish: "on"}`. Add `search: true` only if the person asked for search engines to list it. Add `copying: true` only if they want readers to be able to save their own copy. Each `publish: "on"` sets it again.
 3. It stays live and follows edits. Things moved into a published collection become public too: say so before moving them.
 4. `share {publish: "off"}` stops it at once.
+
+To save the person's own copy of someone else's published page (its top bar says Save a copy), call `organise {what: "template", action: "duplicate", name, preview: true}` with the page's address as `name`. Tell the person what it makes and ask, then call it again without `preview`.
 
 Read the item first as a stranger would, the same as for a guest link. If publishing is turned off for the team, or a page was taken down, tell the person. Don't share it another way.
 
@@ -182,8 +185,9 @@ Read `help {topic: "guides"}` first.
    - Look at the picture yourself before you send it.
    - `hovernotesPage.uncover()`, then go on.
 5. Send pictures with `upload`: it gives an address that works once. Don't paste pictures into the chat and don't send them anywhere else.
-6. Make the guide with `guide`. One action in each step, starting with the verb and the button's own words: "Choose “Refund”." Steps are plain words: markdown would show as asterisks. Say what the person should see when it worked.
-7. `read` it and follow it as if you were new.
+6. Make the guide with `guide`. One action in each step, starting with the verb and the button's own words: "Choose “Refund”." Steps are plain words: markdown would show as asterisks. Say what the person should see when it worked. A box zooms its picture; add `"zoom": false` to a step to show the whole picture.
+7. `guide {item, ready: true}` when the person is happy with it. Ready is not the web: it is still only for who it is shared with.
+8. `read` it and follow it as if you were new.
 
 One picture without steps is a `capture`.
 
