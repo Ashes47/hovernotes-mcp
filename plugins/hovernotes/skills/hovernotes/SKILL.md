@@ -139,10 +139,11 @@ Read `help {topic: "canvas"}` before the first one.
 - Say what is there and how it connects, and let `canvas` place it. Use exact places only for a real drawing or a small fix.
 - Choose the layout by meaning: a flow for steps, columns for stages or teams, a grid for things of one kind, a mind map for ideas, a timeline for dates.
 - Keep it small. Past about 25 boxes, use titled groups or make two canvases.
-- A few words in a box. The long text belongs in a note: put the real note on the canvas instead of a copy.
+- A few words in a box. The long text belongs in a note: put the real note on the canvas instead of a copy. Guides, collections and other canvases go on as cards that open them.
 - Use colour for meaning, two to four colours, the same meaning everywhere. Don't let colour be the only sign.
 - Label an arrow only when the relation isn't plain. Avoid arrows from everything to everything.
 - When you change a canvas someone else made, touch only what was asked. Don't tidy the whole canvas unless they want that: people remember where things are.
+- An earlier version can come back with `restore`. It changes the canvas for everyone on it, so ask first and name the day. What is there now is kept as a version.
 - **Look at the picture you get back, every time.** Check for text that is cut, boxes that overlap, arrows through boxes and lonely parts. Fix them, then look again.
 
 ## Pinning to a web page
