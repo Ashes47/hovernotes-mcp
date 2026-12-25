@@ -138,6 +138,6 @@ HoverNotes' own privacy policy: [hovernotes.app/privacy](https://hovernotes.app/
 - `plugins/hovernotes`: the Claude Code plugin and the skill.
 - `scripts/validate.mjs`: checks that the skill names only tools and options that exist. Run `node scripts/validate.mjs`.
 
-HoverNotes itself is not in this repo. For a problem or an idea, [open an issue](https://github.com/Ashes47/hovernotes-mcp/issues). Please leave out private text.
+HoverNotes itself is not in this repo. For a problem or an idea, [open an issue](https://github.com/Ashes47/hovernotes-mcp/issues/new/choose), or ask your agent to report it: it shows you the text first. Please leave out private text.
 
 MIT licence. Made by the HoverNotes team.

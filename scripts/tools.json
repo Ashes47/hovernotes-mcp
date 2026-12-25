@@ -4,7 +4,7 @@
     "workspaces": { "risk": "read", "options": {} },
     "search": { "risk": "read", "options": {"words": null, "workspace": null, "page_address": null, "website": null, "tag": null, "collection": null, "kind": ["any", "note", "guide", "canvas", "capture", "golink", "recording", "collection"], "outdated": null, "in_trash": null, "cursor": null} },
     "read": { "risk": "read", "options": {"workspace": null, "items": null, "pictures": null, "comments": null, "history": null, "cursor": null} },
-    "help": { "risk": "read", "options": {"topic": ["basics", "canvas", "collections", "guides", "pinning", "publishing", "recordings", "views"]} },
+    "help": { "risk": "read", "options": {"topic": ["basics", "canvas", "collections", "feedback", "guides", "pinning", "publishing", "recordings", "views"]} },
     "write_note": { "risk": "write", "options": {"workspace": null, "item": null, "title": null, "text": null, "at_end": null, "passage": null, "version": null, "tags": null, "new_tags": null, "page_address": null, "show_on": ["as_is", "this_page", "pages_like_it"], "chapters": null, "trim": null, "recorded_on": null, "request_id": null} },
     "comment": { "risk": "write", "options": {"workspace": null, "item": null, "action": ["add", "reply", "edit", "delete", "restore", "resolve", "reopen"], "comment": null, "text": null, "mention": null, "to_guest": null, "at": null, "shape": null, "request_id": null} },
     "inbox": { "risk": "shows others", "options": {"action": ["list", "read", "unread", "read_all", "accept"], "notification": null, "invite": null, "cursor": null} },

@@ -218,6 +218,7 @@ If something says a limit is reached, say which one and what they can do. Don't 
 - "Not found" can mean it doesn't exist or that this person can't see it. Say both. Don't guess which.
 - "Can only view" or a locked team: say who can help. Don't make a copy to get around it.
 - Too many calls: wait a minute, then go on.
+- HoverNotes itself is broken, or lacks something the person wants: offer once to report it, and read `help {topic: "feedback"}`. Send nothing before they have seen the text and said yes.
 
 ## Before you say it is done
 
