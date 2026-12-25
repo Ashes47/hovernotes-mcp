@@ -115,7 +115,7 @@ Any app that supports remote MCP servers over Streamable HTTP with OAuth should 
 
 **It asks first.** Your agent is told to show its plan and ask before it changes anything, and to ask again before Trash, a guest link or publishing. These are instructions, not locks. Your AI app also lets you choose which tools need your approval. We suggest that you keep approval on for `trash`, `share` and `guest_link`.
 
-**It can't** pay or change your plan, delete anything for good, change how you sign in, or connect other devices and agents. Only you can.
+**It can't** pay or change your plan, change how you sign in, or connect other devices and agents. Only you can. What it removes goes to Trash. It can delete what is in Trash for good, and it's told to ask you first.
 
 Changes show who made them, such as "by Claude for you". To disconnect: HoverNotes, **Settings > Connected agents**.
 
