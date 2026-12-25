@@ -117,7 +117,7 @@ Any app that supports remote MCP servers over Streamable HTTP with OAuth should 
 
 **It can't** pay or change your plan, change how you sign in, or connect other devices and agents. Only you can. What it removes goes to Trash. It can delete what is in Trash for good, and it's told to ask you first.
 
-Changes show who made them, such as "by Claude for you". To disconnect: HoverNotes, **Settings > Connected agents**.
+Changes show who made them, such as "by Claude for you". To disconnect: HoverNotes, **Settings > AI agents**.
 
 ### Pinning and pictures need a browser
 
